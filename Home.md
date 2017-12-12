@@ -1,0 +1,2 @@
+Welcome to the 30-seconds-of-code wiki!
+/div><div class="article_infobottom" ><div style="float:left;"><span class="article_infobottom_newsletter">Ennyi nem elég? <a href="/modules/newsletter/registration.php">Iratkozzon fel hírlevelünkre!</a></span></div><div style="float:right">       <span class="recommend">
